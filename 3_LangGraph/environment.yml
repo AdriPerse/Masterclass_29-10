@@ -1,0 +1,22 @@
+name: langgraph101
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.5
+  - pip
+  - jupyter
+  - notebook
+  - ipykernel
+  - pip:
+    - langgraph==0.2.72
+    - langchain==0.3.20
+    - langchain-chroma
+    - langgraph-supervisor==0.0.2
+    - langchain-openai==0.3.5
+    - langchain-community==0.3.17
+    - openai
+    - python-dotenv
+    - wikipedia
+    - langchain-tavily
+    - yfinance

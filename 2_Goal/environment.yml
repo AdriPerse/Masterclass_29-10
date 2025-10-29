@@ -1,0 +1,14 @@
+name: goal_based_agent
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10.11
+  - pip:
+    - langchain==0.3.27
+    - langchain-openai
+    - openai
+    - python-dotenv
+    - streamlit
+
+  
